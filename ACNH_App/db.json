@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "0",
+      "username": "Josianne Tabasco",
+      "email": "josikipik@gmail.com",
+      "password": "fake-password"
+    }
+  ],
+  "items": [
+    {
+      "name": "Fauteuil Rococo",
+      "price": "10000",
+      "img": "",
+      "collection": "Rococo",
+      "owned": false,
+      "id": "bbR6RVfS758"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<div class="card">
+    <form [formGroup]="formData" (ngSubmit)="onRegister()">
+        <label for="username">Pseudo: </label>
+        <input formControlName="username" id="username" type="text" placeholder="JohnSnow23" required>
+        <label for="email">Email: </label>
+        <input formControlName="email" id="email" type="email" placeholder="john23@gmail.com" required>
+        <label for="password">Mot de passe: </label>
+        <input formControlName="password" id="password" type="password" min-length="8" required>
+        <button type="submit">S'enregister</button>
+    </form>
+    <a href="login">Déjà venu(e)? S'identifier</a>
+</div>

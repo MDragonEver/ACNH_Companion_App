@@ -1,0 +1,63 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 2rem auto;
+    width: 50%;
+    padding: 1rem;
+    gap: 1.5rem;
+    border-radius: 15px;
+    background-color: var(--white);
+    box-shadow: 1px 1px 20px 10px lightgray;
+    box-shadow: 0px 10px 40px 10px grey;
+    
+    .intro{
+        color: var(--mint);
+        text-align: justify;
+        margin: 1rem auto;
+        width: 75%;
+    }
+
+    img {
+        width: 125px;
+        height: 75px;
+        aspect-ratio: 5/3;
+    }
+
+    button {
+        background-color: var(--coffee);
+        color:var(--mustard);
+        border-radius: 15px;
+        width: 15rem;
+        padding: 0.1rem;
+        border: 2px solid var(--white);
+        font-size: 1em;
+        //add animation CTA
+        animation: pulseGlow 3s infinite ease-in-out;
+       
+        &:hover {
+            transform: scale(1.1);
+            transition: 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+        }
+    }
+}
+
+ @keyframes pulseGlow {
+  0%,100% {
+    box-shadow: 0 0 0 var(--sky);
+  }
+  50% {
+    box-shadow: 0 0 24px var(--sky);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+    .card{
+        img {
+            width: 425px;
+            height: 250px;
+            aspect-ratio: 5/3; 
+        }
+    }   
+}

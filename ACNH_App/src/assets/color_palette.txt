@@ -1,0 +1,30 @@
+//Color Palette
+- CSV
+
+FBD654,F4EAE0,14B47A,78C6D2,926137
+
+- With #
+
+#FBD654, #F4EAE0, #14B47A, #78C6D2, #926137
+
+- Array
+
+["FBD654","F4EAE0","14B47A","78C6D2","926137"]
+
+- Object
+
+{"Mustard":"FBD654","Linen":"F4EAE0","Mint Leaf":"14B47A","Sky Blue (Light)":"78C6D2","Toffee Brown":"926137"}
+
+- Extended Array
+
+[{"name":"Mustard","hex":"FBD654","rgb":[251,214,84],"cmyk":[0,15,67,2],"hsb":[47,67,98],"hsl":[47,95,66],"lab":[87,-1,67]},{"name":"Linen","hex":"F4EAE0","rgb":[244,234,224],"cmyk":[0,4,8,4],"hsb":[30,8,96],"hsl":[30,48,92],"lab":[93,2,6]},{"name":"Mint Leaf","hex":"14B47A","rgb":[20,180,122],"cmyk":[89,0,32,29],"hsb":[158,89,71],"hsl":[158,80,39],"lab":[65,-52,19]},{"name":"Sky Blue (Light)","hex":"78C6D2","rgb":[120,198,210],"cmyk":[43,6,0,18],"hsb":[188,43,82],"hsl":[188,50,65],"lab":[75,-21,-14]},{"name":"Toffee Brown","hex":"926137","rgb":[146,97,55],"cmyk":[0,34,62,43],"hsb":[28,62,57],"hsl":[28,45,39],"lab":[46,15,32]}]
+
+- XML
+
+<palette>
+  <color name="Mustard" hex="FBD654" r="251" g="214" b="84" />
+  <color name="Linen" hex="F4EAE0" r="244" g="234" b="224" />
+  <color name="Mint Leaf" hex="14B47A" r="20" g="180" b="122" />
+  <color name="Sky Blue (Light)" hex="78C6D2" r="120" g="198" b="210" />
+  <color name="Toffee Brown" hex="926137" r="146" g="97" b="55" />
+</palette>
