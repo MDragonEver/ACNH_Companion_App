@@ -1,7 +1,7 @@
 <div class="card">
-    <form [formGroup]="formData" (ngSubmit)="onLogin()">
-        <label for="email">Email: </label>
-        <input formControlName="email" id="email" type="email" placeholder="john23@gmail.com" required>
+    <form [formGroup]="formData" (ngSubmit)="submit()">
+        <label>Email: </label>
+        <input formControlName="email" type="email" placeholder="john23@gmail.com" required>
         <label for="password">Mot de passe: </label>
         <input formControlName="password" id="password" type="password" min-length="8" required>
         <button type="submit">Se connecter</button>

@@ -5,6 +5,21 @@
       "username": "Josianne Tabasco",
       "email": "josikipik@gmail.com",
       "password": "fake-password"
+    },
+    {
+      "email": "josikipik@gmail.com",
+      "password": "fake-password",
+      "id": "EqNUSVJf6lI"
+    },
+    {
+      "email": "josikipik@gmail.com",
+      "password": "fake-password",
+      "id": "yRZ-PsbJ0GU"
+    },
+    {
+      "email": "josikipik@gmail.com",
+      "password": "fake-password",
+      "id": "gM-O6tLFKlI"
     }
   ],
   "items": [
@@ -24,7 +39,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Fair Arch",
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairArch_Remake_0_0.png",
@@ -32,7 +47,7 @@
       "owned": true,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Fair Balloon",
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairBalloon_Remake_0_0.png",
@@ -40,7 +55,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Fair Bench",
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairBench_Remake_0_0.png",
@@ -48,7 +63,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -56,7 +71,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -64,7 +79,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -72,7 +87,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -80,7 +95,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -88,7 +103,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -96,7 +111,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -104,7 +119,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -112,7 +127,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -120,7 +135,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -128,7 +143,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -136,7 +151,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -144,7 +159,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -152,7 +167,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -160,7 +175,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -168,7 +183,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -176,7 +191,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -184,7 +199,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -192,7 +207,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -200,7 +215,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -208,7 +223,7 @@
       "owned": false,
       "id": "bbR6RVfS758"
     },
-        {
+    {
       "name": "Bureau Antique",
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
@@ -216,5 +231,6 @@
       "owned": false,
       "id": "bbR6RVfS758"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

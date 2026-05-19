@@ -1,7 +1,7 @@
-import { Component, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { Component, inject } from '@angular/core';
+import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import { userService } from '../services/user';
+import { AuthService } from '../services/auth.service';
 
 @Component({
   selector: 'app-login',
@@ -11,44 +11,39 @@ import { userService } from '../services/user';
   templateUrl: './login.html',
   styleUrl: './login.scss',
 })
-export class Login implements OnInit{
-
-  formData!: FormGroup;
-
-  constructor(private router: Router,
-    private builder: FormBuilder,
-  private userService: userService) { }
-
-  ngOnInit() {
-      this.formData = this.builder.group({
-      email: [''],
-      password: ['']
-    })
-    }
-
-  onLogin() {
-    const { email, password } = this.formData.value;
-
-    console.log(email, ' ', password)
-
-    this.userService.login(email!, password!).subscribe({
-    next: (user) => {
-
-      if (user.length === 0) {
-        alert('Utilisateur introuvable ou mauvais mot de passe');
-        return;
+export class Login {
+  authService = inject(AuthService);
+  router = inject(Router);
+  
+  formData = new FormGroup({
+    email: new FormControl('',
+      {
+        nonNullable: true,
+        validators : [Validators.required, Validators.minLength(3)]
+      }),
+    password: new FormControl('',
+      {
+        nonNullable: true,
+        validators: [Validators.required, Validators.minLength(8)]
       }
-
-      alert(`Utilisateur connecté : ${user[0].username}`);
-
-      this.formData.reset();
-      this.router.navigateByUrl('/list');
-    },
-
-    error: (err) => {
-      console.error('Erreur serveur : ', err);
+    )
+  });
+  
+  submit() {
+    if (this.formData.invalid) return;
+    const { email, password } = this.formData.getRawValue();
+    this.login(email, password);
+  }
+  
+  login(email: string, password: string) {
+    this.authService.login(email, password).subscribe({
+      next: () => {
+        void this.router.navigate(['list']);
+      },
+      error: () => {
+        console.log("error try again");
+      }
     }
-  });  
-
+    );
   }
 }

@@ -2,6 +2,7 @@ import { Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
 import { Item } from '../models/item.model';
 import { HttpClient } from '@angular/common/http';
+import { environment } from '../../../environments/environment.development';
 
 @Injectable({
   providedIn: 'root',
@@ -12,9 +13,9 @@ export class ItemService {
 
   constructor(private http: HttpClient) { }
   
-  private apiUrl = `http://localhost:3000/items`;
+  baseUrl = environment.apiUrl + 'items';
 
   getAllItems() {
-    return this.http.get<Item[]>(this.apiUrl);
+    return this.http.get<Item[]>(this.baseUrl);
   }
 }
