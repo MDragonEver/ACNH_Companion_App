@@ -1,0 +1,73 @@
+h2 {
+  text-align: center;
+  margin: auto;
+  color: var(--mustard);
+  background-color: var(--coffee);
+  width: 300px;
+  border-radius: 10px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+    max-width: 800px; 
+    padding: 2rem;
+}
+
+table {
+    background-color: var(--mint);
+    color: var(--white);
+
+    td {
+        padding: 0.5em;
+        text-align: center;
+        vertical-align: middle;
+    }
+}
+
+tbody {
+    tr {
+        &:nth-of-type(odd){
+            background-color: #9bf770;
+        }
+        &:hover{
+            background-color: rgba($color: #a5a5a4, $alpha: 1);
+        }
+    }
+}
+
+.checkbox input {
+  display: none;
+}
+
+.checkbox span {
+  width: 40px;
+  height: 40px;
+  border: 2px solid #666;
+  display: inline-block;
+  border-radius: 4px;
+  position: relative;
+  cursor: pointer;
+}
+
+.checkbox input:checked + span {
+  background: var(--coffee);
+  border-color: var(--white);
+}
+
+.checkbox input:checked + span::after {
+  content: "";
+  position: absolute;
+  padding: 1px;
+  width: 8px;
+  height: 16px;
+  border: solid var(--mustard);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.ItemRow {
+    background-color: var(--white);
+    color: var(--mint);
+} 
