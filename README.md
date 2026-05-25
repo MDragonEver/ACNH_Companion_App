@@ -1,2 +1,15 @@
 # ACNH_Companion_App
-An app to track owned items in the Animal Crossing New Horizon game.  
+
+Application pour suivre les objets possédés dans *Animal Crossing: New Horizons*.
+
+Le code de l’application se trouve dans le dossier **`ACNH_App/`**.
+
+## Démarrage rapide
+
+```bash
+cd ACNH_App
+npm install
+npm run dev
+```
+
+Voir [ACNH_App/README.md](ACNH_App/README.md) pour le détail (API, auth, scripts).

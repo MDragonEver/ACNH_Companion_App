@@ -1,59 +1,83 @@
-# ACNHApp
+# ACNH Companion App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
+Application Angular pour suivre les objets/meubles possédés dans *Animal Crossing: New Horizons*.
 
-## Development server
+- **Frontend** : Angular (`http://localhost:4200`)
+- **API** : Express + `db.json` (`http://localhost:3000`)
 
-To start a local development server, run:
+## Prérequis
 
-```bash
-ng serve
-```
+- [Node.js](https://nodejs.org/) (LTS recommandé)
+- npm (fourni avec Node)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Installation
 
 ```bash
-ng generate component component-name
+cd ACNH_App
+npm install
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Lancer le projet en développement
+
+**Une seule commande** (API + Angular en parallèle) :
 
 ```bash
-ng generate --help
+npm run dev
 ```
 
-## Building
+Puis ouvrir [http://localhost:4200](http://localhost:4200).
 
-To build the project run:
+### Ou deux terminaux séparés
 
-```bash
-ng build
+| Terminal | Commande | Rôle |
+|----------|----------|------|
+| 1 | `npm run api` | Serveur Express + `db.json` |
+| 2 | `npm start` | Application Angular |
+
+## Scripts npm utiles
+
+| Script | Description |
+|--------|-------------|
+| `npm run dev` | Lance l’API et le front ensemble |
+| `npm run api` | API Express seule (port 3000) |
+| `npm start` | Front Angular seul (port 4200) |
+| `npm run build` | Build de production |
+
+## API (résumé)
+
+| Méthode | Route | Description |
+|---------|--------|-------------|
+| GET | `/api/items` | Liste des objets |
+| PATCH | `/api/items/:id` | Met à jour `owned` (`{ "owned": true }`) |
+| POST | `/api/auth/register` | Inscription + session |
+| POST | `/api/auth/login` | Connexion + session (cookie) |
+| GET | `/api/auth/me` | Utilisateur connecté |
+| POST | `/api/auth/logout` | Déconnexion |
+
+La base est le fichier **`db.json`** à la racine de `ACNH_App/`.
+
+## Compte de test
+
+Si présent dans `db.json` :
+
+- Email : `josikipik@gmail.com`
+- Mot de passe : `fake-password`
+
+## Structure
+
+```
+ACNH_App/
+├── db.json          # Données (users + items)
+├── server/
+│   └── index.js     # API Express
+└── src/             # Application Angular
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+## Notes
 
-## Running unit tests
+- Les mots de passe sont stockés en clair dans `db.json` : **uniquement pour le développement local**.
+- Après modification du code serveur, redémarrer `npm run api` (ou `npm run dev`).
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Ressources Angular
 
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Documentation CLI : [angular.dev/tools/cli](https://angular.dev/tools/cli)

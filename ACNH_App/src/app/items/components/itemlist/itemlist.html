@@ -19,7 +19,12 @@
                     <td>{{ item.collection }}</td>
                     <td>
                         <label class="checkbox">
-                        <input class="isOwnedItem" type="checkbox" [checked]="item.owned">
+                        <input
+                          class="isOwnedItem"
+                          type="checkbox"
+                          [checked]="item.owned"
+                          (change)="toggleOwned(item, $event)"
+                        />
                         <span></span>
                         </label>
                     </td>

@@ -1,47 +1,42 @@
-import { Component, OnInit } from '@angular/core';
-import { FormBuilder, FormGroup, ReactiveFormsModule } from '@angular/forms';
+import { Component, inject, OnInit } from '@angular/core';
+import { FormBuilder, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import { userService } from '../services/user';
+import { AuthService } from '../services/auth.service';
 
 @Component({
   selector: 'app-register',
-  imports: [
-    ReactiveFormsModule
-  ],
+  imports: [ReactiveFormsModule],
   templateUrl: './register.html',
   styleUrl: './register.scss',
 })
 export class Register implements OnInit {
+  private readonly router = inject(Router);
+  private readonly authService = inject(AuthService);
+  private readonly builder = inject(FormBuilder);
 
   formData!: FormGroup;
 
-  constructor(private router: Router,
-    private userService: userService,
-    private builder: FormBuilder          
-  ) {}
-  
   ngOnInit(): void {
     this.formData = this.builder.group({
-      username: [''],
-      email: [''],
-      password: ['']
-    })
+      username: ['', Validators.required],
+      email: ['', [Validators.required, Validators.email]],
+      password: ['', [Validators.required, Validators.minLength(8)]],
+    });
   }
 
   onRegister() {
+    if (this.formData.invalid) return;
 
-    if (this.formData.invalid) return console.log("invalid data");
+    const { username, email, password } = this.formData.getRawValue();
 
-    this.userService.createUser(this.formData.value).subscribe({
-      next: (response) => {
-        console.log("user added", response);
+    this.authService.register(username, email, password).subscribe({
+      next: () => {
         this.formData.reset();
+        void this.router.navigate(['list']);
       },
       error: (err) => {
-        console.log(err);
-      }
+        console.error('Inscription échouée', err);
+      },
     });
-
-    this.router.navigateByUrl("");
   }
 }

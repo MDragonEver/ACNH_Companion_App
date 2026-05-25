@@ -1,4 +1,5 @@
 export interface CurrentUser {
-    id: number,
-    username: string
+  id: string;
+  username: string;
+  email: string;
 }

@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { ItemService } from '../../services/item-service';
 import { AsyncPipe, CommonModule } from '@angular/common';
 import { AuthService } from '../../../services/auth.service';
+import { Item } from '../../models/item.model';
 
 @Component({
   selector: 'app-itemlist',
@@ -16,5 +17,16 @@ export class Itemlist {
   private itemService = inject(ItemService);
   authService = inject(AuthService);
 
-   items$ = this.itemService.getAllItems();
+  items$ = this.itemService.getAllItems();
+
+  toggleOwned(item: Item, event: Event) {
+    const input = event.target as HTMLInputElement;
+    const owned = input.checked;
+
+    this.itemService.updateOwned(item.id, owned).subscribe({
+      error: () => {
+        input.checked = !owned;
+      },
+    });
+  }
 }

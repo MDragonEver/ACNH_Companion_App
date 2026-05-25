@@ -28,8 +28,8 @@
       "price": "10000",
       "img": "/assets/Furniture Icons/FtrAcorsticguitar_Remake_0_0.png",
       "collection": "Instruments de musique",
-      "owned": false,
-      "id": "bbR6RVfS758"
+      "owned": true,
+      "id": "item-001"
     },
     {
       "name": "Bureau Antique",
@@ -37,7 +37,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-002"
     },
     {
       "name": "Fair Arch",
@@ -45,15 +45,15 @@
       "img": "/assets/Furniture Icons/Ftr8fairArch_Remake_0_0.png",
       "collection": "Fair",
       "owned": true,
-      "id": "bbR6RVfS758"
+      "id": "item-003"
     },
     {
       "name": "Fair Balloon",
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairBalloon_Remake_0_0.png",
       "collection": "Fair",
-      "owned": false,
-      "id": "bbR6RVfS758"
+      "owned": true,
+      "id": "item-004"
     },
     {
       "name": "Fair Bench",
@@ -61,7 +61,7 @@
       "img": "/assets/Furniture Icons/Ftr8fairBench_Remake_0_0.png",
       "collection": "Fair",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-005"
     },
     {
       "name": "Bureau Antique",
@@ -69,7 +69,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-006"
     },
     {
       "name": "Bureau Antique",
@@ -77,7 +77,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-007"
     },
     {
       "name": "Bureau Antique",
@@ -85,7 +85,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-008"
     },
     {
       "name": "Bureau Antique",
@@ -93,7 +93,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-009"
     },
     {
       "name": "Bureau Antique",
@@ -101,7 +101,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-010"
     },
     {
       "name": "Bureau Antique",
@@ -109,7 +109,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-011"
     },
     {
       "name": "Bureau Antique",
@@ -117,7 +117,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-012"
     },
     {
       "name": "Bureau Antique",
@@ -125,7 +125,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-013"
     },
     {
       "name": "Bureau Antique",
@@ -133,7 +133,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-014"
     },
     {
       "name": "Bureau Antique",
@@ -141,7 +141,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-015"
     },
     {
       "name": "Bureau Antique",
@@ -149,7 +149,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-016"
     },
     {
       "name": "Bureau Antique",
@@ -157,7 +157,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-017"
     },
     {
       "name": "Bureau Antique",
@@ -165,7 +165,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-018"
     },
     {
       "name": "Bureau Antique",
@@ -173,7 +173,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-019"
     },
     {
       "name": "Bureau Antique",
@@ -181,7 +181,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-020"
     },
     {
       "name": "Bureau Antique",
@@ -189,7 +189,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-021"
     },
     {
       "name": "Bureau Antique",
@@ -197,7 +197,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-022"
     },
     {
       "name": "Bureau Antique",
@@ -205,7 +205,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-023"
     },
     {
       "name": "Bureau Antique",
@@ -213,7 +213,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-024"
     },
     {
       "name": "Bureau Antique",
@@ -221,7 +221,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-025"
     },
     {
       "name": "Bureau Antique",
@@ -229,7 +229,7 @@
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
       "owned": false,
-      "id": "bbR6RVfS758"
+      "id": "item-026"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

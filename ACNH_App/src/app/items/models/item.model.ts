@@ -4,6 +4,6 @@ export interface Item {
   collection: string;
   img: string;
   descriptionImg: string;
-  id: number;
+  id: string;
   owned: boolean;
 }
