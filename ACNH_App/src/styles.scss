@@ -1,4 +1,4 @@
-/* You can add global styles to this file, and also import other style files */
+// --- Material Symbols (icônes Google Fonts) ---
 .material-symbols-outlined {
   font-family: 'Material Symbols Outlined';
   font-weight: normal;
@@ -16,58 +16,166 @@
     'opsz' 24;
 }
 
-:root{
-    --mustard:#FBD654;
-    --white: #F4EAE0;
-    --mint: #14B47A;
-    --sky: #78C6D2;
-    --coffee: #926137;
-
-    .peralta-regular {
-        font-family: "Peralta", serif;
-        font-weight: 400;
-        font-style: normal;
-    }
+// --- Variables (palette + états formulaire) ---
+:root {
+  --mustard: #ffce42;
+  --white: #f7f7d6;
+  --mint: #13b278;
+  --sky: #85cedc;
+  --coffee: #ac8448;
+  --error: #f00;
+  --error-bg: #ff636391;
 }
 
+.peralta-regular {
+  font-family: 'Peralta', serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+// --- Base ---
 *:not(.material-symbols-outlined) {
-    font-family: "Peralta";
+  font-family: 'Peralta', serif;
 }
 
 body {
-    background-color: var(--sky);
+  background-color: var(--sky);
 }
 
+a {
+  color: var(--coffee);
+  font-style: italic;
+  font-size: smaller;
+}
+
+// --- Utilitaires ---
+.shadow {
+  box-shadow: 0 10px 40px 10px grey;
+}
+
+// --- Messages de validation ---
+small {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 0.25rem;
+  padding: 0.3rem;
+  font-size: 0.7em;
+  font-style: italic;
+  text-align: center;
+  color: var(--error);
+  background-color: var(--error-bg);
+  border: 1px solid var(--error);
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--error);
+}
+
+// --- Champs de formulaire ---
+input {
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  color: var(--mint);
+
+  &::placeholder {
+    color: var(--sky);
+  }
+
+  // Aligné sur l'affichage des <small> : touché + invalide (Validators Angular)
+  &.ng-invalid.ng-touched {
+    border-color: var(--error);
+  }
+}
+
+// --- Cartes & formulaires (login, register, home) ---
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 300px;
+  margin: auto;
+  padding: 1rem 0.5rem 0.5rem;
+  color: var(--sky);
+  background-color: var(--white);
+  border-radius: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  color: var(--white);
+  background-color: var(--mint);
+  border: 1px solid var(--coffee);
+  border-radius: 15px;
+
+  > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+// --- Boutons ---
 button {
-    background-color: var(--mustard);
-    border-radius: 10px;
-    border: none;
-    box-shadow: 0px 0px 10px 4px #87732a;
-    width: 40px;
-    height: 40px;
-    color: var(--coffee);
-    transition:
-     box-shadow 0.2s ease;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  color: var(--mint);
+  background-color: var(--white);
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--sky);
+  transition: box-shadow 0.2s ease;
 
-    &:hover {
-        animation: pulse 0.8s infinite ease-in-out;
-    }
+  &:hover {
+    animation: pulse 0.8s infinite ease-in-out;
+  }
 
-    &:active {
-        background-color: #78C6D2;
+  &:active {
+    background-color: var(--sky);
+  }
+
+  &:has(.material-symbols-outlined) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 0;
+
+    .material-symbols-outlined {
+      display: block;
+      line-height: 1;
     }
+  }
 }
 
+// --- Animations ---
 @keyframes pulse {
-  0% {
+  0%,
+  100% {
     transform: scale(1);
   }
 
   50% {
     transform: scale(1.06);
   }
+}
 
-  100% {
-    transform: scale(1);
+// --- Responsive ---
+@media screen and (min-width: 1024px) {
+  .card {
+    width: 400px;
+    font-size: 16px;
+
+    input {
+      width: 200px;
+    }
   }
 }

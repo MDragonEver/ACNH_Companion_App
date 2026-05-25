@@ -13,3 +13,5 @@ npm run dev
 ```
 
 Voir [ACNH_App/README.md](ACNH_App/README.md) pour le détail (API, auth, scripts).
+
+# Utilisation de CursorAI pour ajout du serveur Node.js/Express et correction des erreurs

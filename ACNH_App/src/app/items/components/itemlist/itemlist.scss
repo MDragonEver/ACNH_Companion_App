@@ -7,12 +7,29 @@ h2 {
   border-radius: 10px;
 }
 
-.card {
+.cardList {
     display: flex;
     flex-direction: column;
     margin: auto;
     max-width: 800px; 
     padding: 2rem;
+}
+
+.infoCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 1rem;
+  padding: 0.5rem;
+  width: 200px;
+  background-color: var(--white);
+  color: var(--mint);
+  border-radius: 15px;
+}
+
+.reward {
+  color: gold;
 }
 
 table {
@@ -37,6 +54,12 @@ tbody {
     }
 }
 
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .checkbox input {
   display: none;
 }
@@ -45,9 +68,11 @@ tbody {
   width: 40px;
   height: 40px;
   border: 2px solid #666;
-  display: inline-block;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 4px;
-  position: relative;
   cursor: pointer;
 }
 
@@ -58,13 +83,11 @@ tbody {
 
 .checkbox input:checked + span::after {
   content: "";
-  position: absolute;
-  padding: 1px;
   width: 8px;
   height: 16px;
   border: solid var(--mustard);
   border-width: 0 2px 2px 0;
-  transform: rotate(45deg);
+  transform: rotate(45deg) translate(-1px, -2px);
 }
 
 .ItemRow {

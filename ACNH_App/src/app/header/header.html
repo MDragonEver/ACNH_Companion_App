@@ -1,12 +1,14 @@
 <div class="header-site">
-    <img src="assets/Animal-Crossing-New-Horizons-Logo.png" alt="Logo animal crossing new horizon">
+    <a href="/">
+        <img src="assets/Animal-Crossing-New-Horizons-Logo.png" alt="Logo animal crossing new horizon">
+    </a>
     <h1>Animal Crossing New Horizon Item Tracker App</h1>
     @if (authService.currentUser()) {
-        <button class="logoutBtn" type="button" (click)="logout()" aria-label="Se déconnecter">
+        <button ype="button" (click)="logout()" aria-label="Se déconnecter">
             <span class="material-symbols-outlined">logout</span>
         </button>
     } @else if (isHomePage()) {
-        <button class="loginBtn" type="button" routerLink="login" aria-label="Se connecter">
+        <button type="button" routerLink="login" aria-label="Se connecter">
             <span class="material-symbols-outlined">login</span>
         </button>
     }
