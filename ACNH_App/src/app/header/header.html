@@ -2,7 +2,7 @@
     <img src="assets/Animal-Crossing-New-Horizons-Logo.png" alt="Logo animal crossing new horizon">
     <h1>Animal Crossing New Horizon Item Tracker App</h1>
     @if (authService.currentUser()) {
-        <button class="loginBtn" type="button" (click)="logout()" aria-label="Se déconnecter">
+        <button class="logoutBtn" type="button" (click)="logout()" aria-label="Se déconnecter">
             <span class="material-symbols-outlined">logout</span>
         </button>
     } @else if (isHomePage()) {
