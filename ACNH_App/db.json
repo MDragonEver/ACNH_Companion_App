@@ -84,7 +84,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-008"
     },
     {

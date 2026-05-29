@@ -6,9 +6,11 @@
     "start": "ng serve",
     "api": "node server/index.js",
     "dev": "concurrently -k -n api,web -c blue,green \"npm run api\" \"npm start\"",
-    "build": "ng build",
+    "build": "ng build --base-href ./",
+    "dist": "npm run build -- --configuration development && electron-builder --win --x64",
     "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "electron": "electron ."
   },
   "private": true,
   "packageManager": "npm@11.4.2",
@@ -30,7 +32,34 @@
     "@angular/cli": "^21.2.8",
     "@angular/compiler-cli": "^21.2.0",
     "concurrently": "^9.2.1",
+    "electron": "^42.2.0",
+    "electron-builder": "^26.8.1",
+    "pkg": "^5.8.1",
     "prettier": "^3.8.1",
     "typescript": "~5.9.2"
-  }
+  },
+  "bin": "server/index.js",
+  "pkg": {
+    "targets": [
+      "node18-win-x64"
+    ]
+  },
+  "main": "main.js",
+"build": {
+  "appId": "com.LACROIX-Mélanie.ACNH_App",
+  "productName": "ACNH_App",
+  "win": {
+    "target": "nsis"
+  },
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/ACNH_App/browser/**/*",
+    "main.js",
+    "dist/browser/assets/AppLogo.ico",
+    "server/**/*",
+    "db.json"
+  ]
+}
 }

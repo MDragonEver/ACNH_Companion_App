@@ -7,7 +7,8 @@ const crypto = require('crypto');
 
 const app = express();
 const PORT = 3000;
-const DB_PATH = path.join(__dirname, '..', 'db.json');
+// const DB_PATH = path.join(__dirname, '..', 'db.json')
+const DB_PATH = process.env.DB_PATH;
 const SESSION_COOKIE = 'acnh_session';
 
 /** Lit db.json et renvoie l'objet parsé (users + items). */
@@ -160,7 +161,8 @@ app.post('/api/auth/logout', (_req, res) => {
 app.get('/api/items', async (_req, res) => {
   try {
     const db = await readDb();
-    res.json(db.items ?? []);
+    console.log('db.items', db.items);
+    res.json(db.items);// ?? []);
   } catch {
     res.status(500).json({ message: 'Impossible de lire la base de données.' });
   }
@@ -194,12 +196,6 @@ app.patch('/api/items/:id', async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`API ACNH : http://localhost:${PORT}`);
-  console.log(`  → GET   http://localhost:${PORT}/api/items`);
-  console.log(`  → PATCH http://localhost:${PORT}/api/items/:id`);
-  console.log(`  → POST  http://localhost:${PORT}/api/auth/register`);
-  console.log(`  → POST  http://localhost:${PORT}/api/auth/login`);
-  console.log(`  → GET   http://localhost:${PORT}/api/auth/me`);
-  console.log(`  → POST  http://localhost:${PORT}/api/auth/logout`);
-});
+  app.listen(PORT, () => {
+    console.log(`API ACNH : http://localhost:${PORT}`);
+  });
