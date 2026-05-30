@@ -7,52 +7,6 @@ h2 {
   border-radius: 10px;
 }
 
-.cardList {
-    display: flex;
-    flex-direction: column;
-    margin: auto;
-    max-width: 800px; 
-    padding: 2rem;
-}
-
-.infoCard {
-  position: fixed;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  margin: 0.5rem;
-  padding: 0.5rem;
-  width: 150px;
-  background-color: var(--white);
-  color: var(--mint);
-  border-radius: 15px;
-  font-size: 0.75em;
-}
-
-.profil {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 1rem;
-}
-
-img {
-  width:40px;
-  height: 40px;
-  border-radius: 30px;
-}
-
-.level {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-}
-
-.reward {
-  color: gold;
-}
-
 table {
     background-color: var(--mint);
     color: var(--white);

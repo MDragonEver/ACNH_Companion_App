@@ -34,6 +34,7 @@
     "concurrently": "^9.2.1",
     "electron": "^42.2.0",
     "electron-builder": "^26.8.1",
+    "json-server": "^1.0.0-beta.15",
     "pkg": "^5.8.1",
     "prettier": "^3.8.1",
     "typescript": "~5.9.2"
@@ -45,21 +46,21 @@
     ]
   },
   "main": "main.js",
-"build": {
-  "appId": "com.LACROIX-Mélanie.ACNH_App",
-  "productName": "ACNH_App",
-  "win": {
-    "target": "nsis"
-  },
-  "directories": {
-    "output": "release"
-  },
-  "files": [
-    "dist/ACNH_App/browser/**/*",
-    "main.js",
-    "dist/browser/assets/AppLogo.ico",
-    "server/**/*",
-    "db.json"
-  ]
-}
+  "build": {
+    "appId": "com.LACROIX-Mélanie.ACNH_App",
+    "productName": "ACNH_App",
+    "win": {
+      "target": "nsis"
+    },
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/ACNH_App/browser/**/*",
+      "main.js",
+      "dist/browser/assets/AppLogo.ico",
+      "server/**/*",
+      "db.json"
+    ]
+  }
 }

@@ -7,8 +7,8 @@ const crypto = require('crypto');
 
 const app = express();
 const PORT = 3000;
-// const DB_PATH = path.join(__dirname, '..', 'db.json')
-const DB_PATH = process.env.DB_PATH;
+const DB_PATH = path.join(__dirname, '..', 'db.json')
+// const DB_PATH = process.env.DB_PATH;
 const SESSION_COOKIE = 'acnh_session';
 
 /** Lit db.json et renvoie l'objet parsé (users + items). */
@@ -197,5 +197,6 @@ app.patch('/api/items/:id', async (req, res) => {
 });
 
   app.listen(PORT, () => {
-    console.log(`API ACNH : http://localhost:${PORT}`);
+    console.log(`API ACNH : http://localhost:${PORT}/list`);
+    console.log(`dbson: ${DB_PATH}`);
   });
