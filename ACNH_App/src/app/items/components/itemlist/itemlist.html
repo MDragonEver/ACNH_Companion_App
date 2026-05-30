@@ -4,15 +4,43 @@
     <table>
         <thead>
             <tr>
-                <th>Nom</th>
+                <th (click)="sortColumn('name')">
+                    Nom
+                    @if (sortCategory === 'name') {
+                    <span class="material-symbols-outlined">
+                        {{ sortDirection === 'asc' ? 'arrow_drop_up' : 'arrow_drop_down' }}
+                    </span>
+                    }
+                </th>
                 <th>Image</th>
-                <th>Prix</th>
-                <th>Collection</th>
-                <th>Obtenu?</th>
+                <th (click)="sortColumn('price')">
+                    Prix
+                    @if (sortCategory === 'price') {
+                    <span class="material-symbols-outlined">
+                        {{ sortDirection === 'asc' ? 'arrow_drop_up' : 'arrow_drop_down' }}
+                    </span>
+                    }
+                </th>
+                <th (click)="sortColumn('collection')">
+                    Collection
+                    @if (sortCategory === 'collection') {
+                    <span class="material-symbols-outlined">
+                        {{ sortDirection === 'asc' ? 'arrow_drop_up' : 'arrow_drop_down' }}
+                    </span>
+                    }
+                </th>
+                <th (click)="sortColumn('owned')">
+                    Obtenu?
+                    @if (sortCategory === 'owned') {
+                    <span class="material-symbols-outlined">
+                        {{ sortDirection === 'asc' ? 'arrow_drop_up' : 'arrow_drop_down' }}
+                    </span>
+                    }
+                </th>
             </tr>
         </thead>
         <tbody>
-            @for (item of items$ | async; track item.id) {
+            @for (item of  itemService.items(); track item.id) {
                 <tr class="ItemRow">
                     <td>{{ item.name }}</td>
                     <td><img [src]="item.img" width="50" /></td>

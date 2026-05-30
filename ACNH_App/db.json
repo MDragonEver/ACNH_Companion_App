@@ -34,7 +34,7 @@
       "price": "10000",
       "img": "/assets/Furniture Icons/FtrAcorsticguitar_Remake_0_0.png",
       "collection": "Instruments de musique",
-      "owned": true,
+      "owned": false,
       "id": "item-001"
     },
     {
@@ -42,7 +42,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": true,
+      "owned": false,
       "id": "item-002"
     },
     {
@@ -50,7 +50,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairArch_Remake_0_0.png",
       "collection": "Fair",
-      "owned": true,
+      "owned": false,
       "id": "item-003"
     },
     {
@@ -58,7 +58,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairBalloon_Remake_0_0.png",
       "collection": "Fair",
-      "owned": true,
+      "owned": false,
       "id": "item-004"
     },
     {
@@ -66,7 +66,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairBench_Remake_0_0.png",
       "collection": "Fair",
-      "owned": true,
+      "owned": false,
       "id": "item-005"
     },
     {
@@ -74,7 +74,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": true,
+      "owned": false,
       "id": "item-006"
     },
     {
@@ -82,7 +82,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": true,
+      "owned": false,
       "id": "item-007"
     },
     {
@@ -170,7 +170,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-018"
     },
     {
@@ -178,7 +178,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-019"
     },
     {
@@ -186,7 +186,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-020"
     },
     {
@@ -194,7 +194,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-021"
     },
     {
@@ -202,7 +202,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-022"
     },
     {
@@ -210,7 +210,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-023"
     },
     {
@@ -218,7 +218,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-024"
     },
     {
@@ -226,7 +226,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-025"
     },
     {
@@ -234,7 +234,7 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-026"
     }
   ],

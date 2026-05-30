@@ -16,10 +16,14 @@ import { InfoCard } from "../info-card/info-card";
   styleUrl: './itemlist.scss',
 })
 export class Itemlist {
-  private itemService = inject(ItemService);
+
+  itemService = inject(ItemService);
   authService = inject(AuthService);
 
   items$ = this.itemService.getAllItems();
+
+  sortCategory = '';
+  sortDirection: 'asc' | 'desc' = 'asc';
 
   toggleOwned(item: Item, event: Event) {
     const input = event.target as HTMLInputElement;
@@ -28,5 +32,30 @@ export class Itemlist {
     this.itemService.updateOwned(item.id, owned).subscribe(
       () => this.itemService.allOwnedItems()
     );
+  }
+
+  sortColumn(category: string) {
+    if (this.sortCategory === category) {
+      this.sortDirection = this.sortDirection === 'asc' ? 'desc' : 'asc';
+    }
+    else {
+      this.sortCategory = category;
+      this.sortDirection = 'asc';
+    }
+
+    this.itemService.items.update(items =>
+      [...items].sort((a: any, b: any) => {
+      const valueA = a[category];
+      const valueB = b[category];
+
+      let result = 0;
+      if (typeof valueA === 'string') {
+        result = valueA.localeCompare(valueB);
+      } else {
+        result = (valueA) - valueB;
+      }
+
+    return this.sortDirection === 'asc' ? result : -result;
+    }));
   }
 }
