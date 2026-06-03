@@ -25,7 +25,4 @@ export class ApiService {
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
-export class App {
-  // protected readonly title = signal('ACNH_App');
-
-}
+export class App {}

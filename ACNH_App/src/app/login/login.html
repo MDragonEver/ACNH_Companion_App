@@ -1,10 +1,10 @@
-<div class="card shadow">
-    <form [formGroup]="formData" (ngSubmit)="submit()">
-        <div>
+<div class="card shadow flex pad-1">
+    <form class="flex pad-2 gap-1" [formGroup]="formData" (ngSubmit)="submit()">
+        <div class="flex">
             <label>Email: </label>
             <input formControlName="email" type="email" placeholder="john23@gmail.com" required>
         </div>
-        <div>
+        <div class="flex">
             <label for="password">Mot de passe: </label>
             <input formControlName="password" id="password" type="password" min-length="8" required>
         </div>

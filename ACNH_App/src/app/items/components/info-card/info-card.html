@@ -1,11 +1,11 @@
-<div class="infoCard shadow">
-    <div class="profil">
-        <img src="assets/Profil_icon.png" alt="stars">
+<div class="infoCard mg-1 pad-2 flex shadow">
+    <div class="profil flex gap-2">
+        <img src="assets/Profil_icon.png" alt="custom profile image for user">
         <h4>{{user()?.username}}</h4>
     </div>
     <div>
         <p>Items: {{itemServices.ownedCount()}}/{{totalItem()}}</p>
-        <p class="level">Lvl:
+        <p class="level flex">Lvl:
             @for (star of stars; track $index) {
                 <span class="material-symbols-outlined reward">stars</span>
             }

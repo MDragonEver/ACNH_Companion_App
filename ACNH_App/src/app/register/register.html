@@ -1,20 +1,20 @@
-<div class="card shadow">
-    <form [formGroup]="formData" (ngSubmit)="onRegister()">
-        <div>
+<div class="card shadow flex pad-1">
+    <form class="flex gap-1 pad-2" [formGroup]="formData" (ngSubmit)="onRegister()">
+        <div class="flex">
             <label for="username">Pseudo: </label>
             <input formControlName="username" id="username" type="text" placeholder="JohnSnow23" required>
             @if (formData.get('username')?.touched && formData.get('username')?.hasError('required')) {
                 <small>Vous devez rentrer un pseudo</small>
             }
         </div>
-        <div>
+        <div class="flex">
             <label for="email">Email: </label>
             <input formControlName="email" id="email" type="email" placeholder="john23@gmail.com" required>
             @if (formData.get('email')?.touched && formData.get('email')?.invalid) {
                 <small>Vous devez rentrer une adresse email valide</small>
             }
         </div>
-        <div>
+        <div class="flex">
             <label for="password">Mot de passe: </label>
             <input formControlName="password" id="password" type="password" min-length="8" required>
             @if (formData.get('password')?.touched && formData.get('password')?.hasError('required')) {

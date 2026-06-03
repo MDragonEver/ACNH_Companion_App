@@ -7,25 +7,16 @@
       "password": "fake-password"
     },
     {
-      "email": "josikipik@gmail.com",
-      "password": "fake-password",
-      "id": "EqNUSVJf6lI"
-    },
-    {
-      "email": "josikipik@gmail.com",
-      "password": "fake-password",
-      "id": "yRZ-PsbJ0GU"
-    },
-    {
-      "email": "josikipik@gmail.com",
-      "password": "fake-password",
-      "id": "gM-O6tLFKlI"
-    },
-    {
-      "id": "b95425b1a46b",
-      "username": "GaGouGa",
-      "email": "gg@gg",
+      "id": "0",
+      "username": "Test Rapide",
+      "email": "gg@gg.com",
       "password": "azertyuio"
+    },
+    {
+      "id": "85915a8c956a",
+      "username": "GerardMenSoif",
+      "email": "boisansoif@gmail.com",
+      "password": "Alcool1664"
     }
   ],
   "items": [
@@ -34,15 +25,15 @@
       "price": "10000",
       "img": "/assets/Furniture Icons/FtrAcorsticguitar_Remake_0_0.png",
       "collection": "Instruments de musique",
-      "owned": false,
+      "owned": true,
       "id": "item-001"
     },
     {
       "name": "Bureau Antique",
-      "price": "30000",
+      "price": "50000",
       "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
       "collection": "Antique",
-      "owned": false,
+      "owned": true,
       "id": "item-002"
     },
     {
@@ -50,190 +41,190 @@
       "price": "30000",
       "img": "/assets/Furniture Icons/Ftr8fairArch_Remake_0_0.png",
       "collection": "Fair",
-      "owned": false,
+      "owned": true,
       "id": "item-003"
     },
     {
       "name": "Fair Balloon",
-      "price": "30000",
+      "price": "100",
       "img": "/assets/Furniture Icons/Ftr8fairBalloon_Remake_0_0.png",
       "collection": "Fair",
-      "owned": false,
+      "owned": true,
       "id": "item-004"
     },
     {
       "name": "Fair Bench",
-      "price": "30000",
+      "price": "300",
       "img": "/assets/Furniture Icons/Ftr8fairBench_Remake_0_0.png",
       "collection": "Fair",
-      "owned": false,
+      "owned": true,
       "id": "item-005"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": false,
+      "name": "Alcove japonaise",
+      "price": "80000",
+      "img": "/assets/Furniture Icons/FtrAlcoveJapan_Remake_2_3.png",
+      "collection": "Japon",
+      "owned": true,
       "id": "item-006"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": false,
+      "name": "Etabli",
+      "price": "2000",
+      "img": "/assets/Furniture Icons/FtrWorktable_Remake_0_0.png",
+      "collection": "Bois",
+      "owned": true,
       "id": "item-007"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Balance du zodiaque",
+      "price": "NA",
+      "img": "/assets/Furniture Icons/FtrZodiacLibra.png",
+      "collection": "Zodiaque",
       "owned": true,
       "id": "item-008"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Lion du zodiaque",
+      "price": "NA",
+      "img": "/assets/Furniture Icons/FtrZodiacLeo.png",
+      "collection": "Zodiaque",
       "owned": true,
       "id": "item-009"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Gémeaux du zodiaque",
+      "price": "NA",
+      "img": "/assets/Furniture Icons/FtrZodiacGemini.png",
+      "collection": "Zodiaque",
       "owned": true,
       "id": "item-010"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Table en bois XL",
+      "price": "10000",
+      "img": "/assets/Furniture Icons/FtrWoodenTableL_Remake_0_0.png",
+      "collection": "Bois",
       "owned": true,
       "id": "item-011"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Paravent Cage",
+      "price": "5000",
+      "img": "/assets/Furniture Icons/FtrScreenCage_Remake_0_0.png",
+      "collection": "Prison",
       "owned": true,
       "id": "item-012"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": true,
+      "name": "Grand lit double en bois",
+      "price": "15000",
+      "img": "/assets/Furniture Icons/FtrWoodenBedW_Remake_0_0.png",
+      "collection": "Bois",
+      "owned": false,
       "id": "item-013"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Lampe",
+      "price": "800",
+      "img": "/assets/Furniture Icons/FtrLamp_Remake_0_0.png",
+      "collection": "Lampe",
       "owned": true,
       "id": "item-014"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": true,
+      "name": "Accessoires de nettoyage",
+      "price": "1000",
+      "img": "/assets/Furniture Icons/FtrCleantools_Remake_4_0.png",
+      "collection": "Accessoires",
+      "owned": false,
       "id": "item-015"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Clotûre en bois",
+      "price": "6000",
+      "img": "/assets/Furniture Icons/FtrWoodPile_Remake_1_0.png",
+      "collection": "Bois",
       "owned": true,
       "id": "item-016"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Coin de canapé",
+      "price": "4000",
+      "img": "/assets/Furniture Icons/FtrBoxsofa_Remake_1_0.png",
+      "collection": "Salon",
       "owned": true,
       "id": "item-017"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Pierre moussue",
+      "price": "7000",
+      "img": "/assets/Furniture Icons/FtrGardenrockMoss.png",
+      "collection": "Jardin",
       "owned": true,
       "id": "item-018"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Fanion de fête",
+      "price": "300",
+      "img": "/assets/Furniture Icons/FtrPartydecorationWall_Remake_1_0.png",
+      "collection": "Fête",
       "owned": true,
       "id": "item-019"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Trophée de chasse",
+      "price": "14000",
+      "img": "/assets/Furniture Icons/FtrHuntingtrophy_Remake_0_0.png",
+      "collection": "Art",
       "owned": true,
       "id": "item-020"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Sapin de pomme de pin",
+      "price": "NA",
+      "img": "/assets/Furniture Icons/FtrNutTreeS_Remake_0_0.png",
+      "collection": "Noël",
       "owned": true,
       "id": "item-021"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": true,
+      "name": "Table de camping XL",
+      "price": "8000",
+      "img": "/assets/Furniture Icons/FtrOutdoortableM_Remake_1_5.png",
+      "collection": "Camping",
+      "owned": false,
       "id": "item-022"
     },
     {
-      "name": "Bureau Antique",
+      "name": "Kit modélisation",
       "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": true,
+      "img": "/assets/Furniture Icons/FtrModelkitBox_Remake_6_0.png",
+      "collection": "Jouet",
+      "owned": false,
       "id": "item-023"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
-      "owned": true,
+      "name": "Guppi",
+      "price": "700",
+      "img": "/assets/Furniture Icons/FtrFishGuppi.png",
+      "collection": "Poisson",
+      "owned": false,
       "id": "item-024"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
+      "name": "Tableau luxueux",
+      "price": "80000",
+      "img": "/assets/Furniture Icons/FtrFrameLuxuryWall_Remake_2_2.png",
       "collection": "Antique",
       "owned": true,
       "id": "item-025"
     },
     {
-      "name": "Bureau Antique",
-      "price": "30000",
-      "img": "/assets/Furniture Icons/FtrAntiqueBureau_Remake_0_0.png",
-      "collection": "Antique",
+      "name": "Boeuf du zodiaque",
+      "price": "NA",
+      "img": "/assets/Furniture Icons/FtrEtoOx.png",
+      "collection": "Zodiaque",
       "owned": true,
       "id": "item-026"
     }

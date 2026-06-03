@@ -3,36 +3,47 @@ h2 {
   margin: auto;
   color: var(--mustard);
   background-color: var(--coffee);
-  width: 300px;
+  width: 150px;
   border-radius: 10px;
+  font-size: 1rem;
+}
+
+.cardList {
+    margin: auto;
+    max-width: 800px; 
+    font-size: 0.5rem;
 }
 
 table {
-    background-color: var(--mint);
+    background-color: var(--white);
     color: var(--white);
+    border-radius: 10px;
 
     td {
-        padding: 0.5em;
         text-align: center;
         vertical-align: middle;
     }
 }
 
+tr {
+  cursor: pointer;
+  // flex-direction: row;
+  background-color: var(--mint);
+}
+
 tbody {
     tr {
         &:nth-of-type(odd){
-            background-color: #9bf770;
+            background-color: var(--lightGreen);
         }
         &:hover{
-            background-color: rgba($color: #a5a5a4, $alpha: 1);
+            background-color: var(--highLight);
         }
     }
 }
 
 .checkbox {
   display: inline-flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .checkbox input {
@@ -40,8 +51,8 @@ tbody {
 }
 
 .checkbox span {
-  width: 40px;
-  height: 40px;
+  width: 20px;
+  height: 20px;
   border: 2px solid #666;
   box-sizing: border-box;
   display: inline-flex;
@@ -58,14 +69,37 @@ tbody {
 
 .checkbox input:checked + span::after {
   content: "";
-  width: 8px;
-  height: 16px;
+  width: 4px;
+  height: 8px;
   border: solid var(--mustard);
   border-width: 0 2px 2px 0;
   transform: rotate(45deg) translate(-1px, -2px);
 }
 
 .ItemRow {
-    background-color: var(--white);
+    background-color: var(--middleGreen);
     color: var(--mint);
 } 
+
+// --- Responsive ---
+@media screen and (min-width: 1024px) {
+  h2 {
+    width: 300px;
+    font-size: 1.5rem;
+  }
+
+  .cardList {
+    font-size: 1.5rem;
+  }
+
+  .checkbox span {
+    width: 40px;
+    height: 40px;
+  }
+
+  .checkbox input:checked + span::after {
+  content: "";
+    width: 8px;
+    height: 16px;
+  }
+}
